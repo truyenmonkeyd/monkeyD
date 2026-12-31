@@ -1,0 +1,677 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sáu Năm Sau Hòa Ly, Nàng Trở Về Kinh Thành Khiến Bùi Phủ Dậy Sóng</title>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sáu Năm Sau Hòa Ly, Nàng Trở Về Kinh Thành Khiến Bùi Phủ Dậy Sóng">
+<meta property="og:description" content="Nghe trọn bộ truyện tại Nữ Cường Audio">
+<meta property="og:image" content="https://monkeydd.com/images/story/2026/08/23/1787419887-phu-nhan-thua-tuong.jpg">
+<meta property="og:url" content="https://truyenmonkeyd.github.io/monkeyD/sau-nam-sau-hoa-ly.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sáu Năm Sau Hòa Ly, Nàng Trở Về Kinh Thành Khiến Bùi Phủ Dậy Sóng">
+<meta name="twitter:image" content="https://monkeydd.com/images/story/2026/08/23/1787419887-phu-nhan-thua-tuong.jpg">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5fb;
+    color: #181818;
+}
+
+.header {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-top {
+    max-width: 1180px;
+    margin: auto;
+    padding: 15px 18px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    color: #09a5e5;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.search {
+    width: 270px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.nav {
+    background: white;
+    border-bottom: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.nav a {
+    margin: 0 12px;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1080px;
+    padding: 14px;
+    margin: 15px auto;
+}
+
+.state {
+    display: none;
+}
+
+.state.active {
+    display: block;
+}
+
+.gate {
+    position: relative;
+    overflow: hidden;
+    min-height: 680px;
+    border-radius: 17px;
+    border: 1px solid #ddd;
+    background: #eeeef4;
+}
+
+.bg-grid {
+    position: absolute;
+    inset: 0;
+    padding: 14px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    opacity: .65;
+    filter: blur(1px);
+    pointer-events: none;
+}
+
+.bg-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.shade {
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,.45);
+}
+
+.gate-center {
+    position: relative;
+    min-height: 680px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box, .unlock {
+    width: 620px;
+    max-width: 100%;
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 18px 45px rgba(30,30,70,.16);
+}
+
+.unlock {
+    margin: auto;
+}
+
+.main-title {
+    margin: 0 0 12px;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.sub {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.cover {
+    width: 220px;
+    max-width: 75%;
+    margin: 20px auto;
+}
+
+.cover img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px #0002;
+}
+
+.story-name {
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.45;
+}
+
+.story-meta {
+    color: #0878ee;
+    margin: 9px 0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.done {
+    color: #16a33c;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 12px 0 20px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 62px;
+    padding: 17px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.shopee {
+    background: #ee4d2d;
+    box-shadow: 0 7px 20px #ee4d2d33;
+}
+
+.watch {
+    background: #e62117;
+}
+
+.note {
+    margin-top: 13px;
+    color: #888;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.skip {
+    display: inline-block;
+    margin-top: 15px;
+    color: #666;
+    font-size: 13px;
+}
+
+.check {
+    margin: auto;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #e7f9eb;
+    color: #16a33c;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.profile, .library {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.profile h1 {
+    margin: 0 0 10px;
+    font-size: 27px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px 14px;
+}
+
+.card {
+    background: none;
+    border: 0;
+    padding: 0;
+    text-align: left;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.card-title {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+@media(max-width: 680px) {
+    .header-top {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 21px;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .grid, .bg-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .box, .unlock {
+        padding: 22px 16px;
+    }
+
+    .main-title {
+        font-size: 20px;
+    }
+
+    .story-name {
+        font-size: 18px;
+    }
+
+    .gate, .gate-center {
+        min-height: 620px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-top">
+        <div class="brand">NỮ CƯỜNG AUDIO</div>
+        <input class="search" id="search" placeholder="Tìm kiếm truyện audio...">
+    </div>
+</header>
+
+<nav class="nav">
+    <a href="#" id="home">Trang chủ</a>
+    <a href="#library" id="browse">Thư viện audio</a>
+</nav>
+
+<main class="container">
+
+<section id="gateState" class="state active">
+    <div class="gate">
+        <div class="bg-grid" id="bgGrid"></div>
+        <div class="shade"></div>
+
+        <div class="gate-center">
+            <div class="box">
+
+                <h1 class="main-title">
+                    ỦNG HỘ KÊNH NỮ CƯỜNG AUDIO 💗
+                </h1>
+
+                <div class="sub">
+                    Cảm ơn bạn đã ủng hộ để tụi mình có thể tiếp tục chia sẻ thêm nhiều truyện audio hay.
+                </div>
+
+                <div class="cover">
+                    <img id="gateCover" alt="Ảnh bìa truyện" referrerpolicy="no-referrer">
+                </div>
+
+                <div class="story-name" id="gateTitle"></div>
+                <div class="story-meta">Nữ Cường Audio</div>
+                <div class="done">TRUYỆN AUDIO ĐẦY ĐỦ</div>
+
+                <a id="affiliateButton"
+                   class="btn shopee"
+                   target="_blank"
+                   rel="sponsored noopener noreferrer">
+                    🛍 NHẤN VÀO ĐÂY ĐỂ ỦNG HỘ
+                </a>
+
+                <div class="note">
+                    Đây là link tiếp thị liên kết Shopee hoặc TikTok.
+                    Kênh có thể nhận hoa hồng từ giao dịch đủ điều kiện.
+                    <br>
+                    Link sẽ mở ở tab hoặc ứng dụng khác.
+                    <br>
+                    Sau đó quay lại trang này để xem video.
+                </div>
+
+                <a href="#watch" id="skip" class="skip">
+                    Bỏ qua ủng hộ, tiếp tục xem video
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="unlockState" class="state">
+    <div class="unlock">
+
+        <div class="check">✓</div>
+
+        <h2>ĐÃ SẴN SÀNG XEM VIDEO 💗</h2>
+
+        <div class="sub">
+            Chúc bạn có những phút giây nghe truyện thật vui vẻ!
+        </div>
+
+        <div class="cover">
+            <img id="unlockCover" alt="Ảnh bìa truyện" referrerpolicy="no-referrer">
+        </div>
+
+        <div class="story-name" id="unlockTitle"></div>
+        <div class="done">TRUYỆN AUDIO ĐẦY ĐỦ</div>
+
+        <a class="btn watch"
+           id="watchButton"
+           target="_blank"
+           rel="noopener noreferrer">
+            ▶ XEM VIDEO NGAY
+        </a>
+
+        <div class="note">
+            Video sẽ mở ở tab hoặc ứng dụng khác.
+            <br>
+            Khi quay lại, bạn có thể khám phá thêm truyện hay.
+        </div>
+
+    </div>
+</section>
+
+<section id="libraryState" class="state">
+    <div class="profile">
+        <h1>💗 Nữ Cường Audio</h1>
+        <div class="sub">
+            Truyện cổ đại · Trọng sinh · Báo thù · Nữ cường
+        </div>
+    </div>
+
+    <div class="library">
+        <h2>TOP TRUYỆN AUDIO HAY</h2>
+        <div id="videoGrid" class="grid"></div>
+    </div>
+</section>
+
+</main>
+
+<script>
+
+// ==========================================
+// THONG TIN VIDEO CHINH
+// ==========================================
+
+const PRIMARY_VIDEO = {
+    title: "Sáu Năm Sau Hòa Ly, Nàng Trở Về Kinh Thành Khiến Bùi Phủ Dậy Sóng",
+
+    image: "https://monkeydd.com/images/story/2026/08/23/1787419887-phu-nhan-thua-tuong.jpg",
+
+    url: "https://youtu.be/VdP5RxqzHf0"
+};
+
+// ==========================================
+// GIU NGUYEN 5 LINK AFF GOC
+// ==========================================
+
+const AFFILIATE_LINKS = [
+    "https://s.shopee.vn/6AlFIHjypu",
+    "https://s.shopee.vn/50ZHuA14yI",
+    "https://s.shopee.vn/2gBN7oftXd",
+    "https://s.shopee.vn/8V9A4PUTtQ",
+    "https://vt.tiktok.com/ZS9B9uYcQN7rN-RhYtg/"
+];
+
+// ==========================================
+// THU VIEN VIDEO
+// ==========================================
+
+const VIDEOS = [
+    PRIMARY_VIDEO,
+    {
+        title: "PHU QUÂN PHẢN BỘI, HUYNH TRƯỞNG HẠI TA, SỐNG LẠI TA ĐÒI TỪNG MÓN NỢ",
+        image: "https://monkeydd.com/images/story/2026/09/04/1788496057-dai-khoai-nhan-tam.jpg",
+        url: "https://www.youtube.com/watch?v=xVh88OOZwrk"
+    }
+];
+
+// ==========================================
+// HE THONG HOAT DONG
+// ==========================================
+
+const $ = id => document.getElementById(id);
+
+const states = [
+    "gateState",
+    "unlockState",
+    "libraryState"
+];
+
+let currentVideo = PRIMARY_VIDEO;
+let pending = null;
+
+const storageKey = "nu-cuong:" + location.pathname;
+
+function randomAffiliate() {
+    return AFFILIATE_LINKS[
+        Math.floor(Math.random() * AFFILIATE_LINKS.length)
+    ];
+}
+
+function showState(id) {
+
+    states.forEach(state => {
+        $(state).classList.toggle("active", state === id);
+    });
+
+    try {
+        sessionStorage.setItem(storageKey, JSON.stringify({
+            state: id,
+            video: currentVideo.url
+        }));
+    } catch (e) {}
+
+    window.scrollTo(0, 0);
+}
+
+function platform(url) {
+    return /youtube\.com|youtu\.be/i.test(url)
+        ? "YOUTUBE"
+        : "FACEBOOK";
+}
+
+function prepareVideo(video) {
+
+    currentVideo = video;
+
+    $("gateCover").src = video.image;
+    $("unlockCover").src = video.image;
+
+    $("gateTitle").textContent = video.title;
+    $("unlockTitle").textContent = video.title;
+
+    $("affiliateButton").href = randomAffiliate();
+    $("watchButton").href = video.url;
+
+    $("watchButton").textContent =
+        "▶ XEM TRÊN " + platform(video.url);
+}
+
+function selectVideo(video) {
+    pending = null;
+    prepareVideo(video);
+    showState("gateState");
+}
+
+function finishPending() {
+
+    if (!pending || document.hidden) return;
+
+    const next = pending;
+    pending = null;
+
+    if (next === "libraryState") {
+        renderLibrary();
+    }
+
+    showState(next);
+}
+
+function scheduleState(next) {
+
+    pending = next;
+
+    setTimeout(function() {
+        if (!document.hidden && pending === next) {
+            finishPending();
+        }
+    }, 650);
+}
+
+$("affiliateButton").addEventListener("click", function() {
+    scheduleState("unlockState");
+});
+
+$("skip").addEventListener("click", function(e) {
+    e.preventDefault();
+    pending = null;
+    showState("unlockState");
+});
+
+$("watchButton").addEventListener("click", function() {
+    scheduleState("libraryState");
+});
+
+document.addEventListener("visibilitychange", finishPending);
+window.addEventListener("focus", finishPending);
+window.addEventListener("pageshow", finishPending);
+
+// TAO NEN ANH
+
+for (let i = 0; i < 15; i++) {
+
+    const img = document.createElement("img");
+
+    img.src = VIDEOS[i % VIDEOS.length].image;
+    img.alt = "";
+    img.referrerPolicy = "no-referrer";
+
+    $("bgGrid").appendChild(img);
+}
+
+// HIEN THI THU VIEN
+
+function renderLibrary(query = "") {
+
+    const grid = $("videoGrid");
+
+    grid.innerHTML = "";
+
+    VIDEOS.filter(video =>
+        video.title.toLowerCase().includes(query.toLowerCase())
+    ).forEach(video => {
+
+        const card = document.createElement("button");
+        card.className = "card";
+
+        const image = document.createElement("img");
+
+        image.src = video.image;
+        image.alt = video.title;
+        image.loading = "lazy";
+        image.referrerPolicy = "no-referrer";
+
+        const title = document.createElement("div");
+
+        title.className = "card-title";
+        title.textContent = video.title;
+
+        card.appendChild(image);
+        card.appendChild(title);
+
+        card.onclick = () => selectVideo(video);
+
+        grid.appendChild(card);
+    });
+}
+
+// MENU
+
+$("home").onclick = function(e) {
+    e.preventDefault();
+    selectVideo(PRIMARY_VIDEO);
+};
+
+$("browse").onclick = function(e) {
+    e.preventDefault();
+    pending = null;
+    renderLibrary();
+    showState("libraryState");
+};
+
+$("search").addEventListener("input", function() {
+    pending = null;
+    renderLibrary(this.value);
+    showState("libraryState");
+});
+
+// KHOI TAO
+
+prepareVideo(PRIMARY_VIDEO);
+renderLibrary();
+
+try {
+
+    const saved = JSON.parse(
+        sessionStorage.getItem(storageKey) || "null"
+    );
+
+    if (saved && states.includes(saved.state)) {
+
+        const video = VIDEOS.find(v => v.url === saved.video);
+
+        if (video) prepareVideo(video);
+
+        showState(saved.state);
+    }
+
+} catch (e) {}
+
+</script>
+
+</body>
+</html>
