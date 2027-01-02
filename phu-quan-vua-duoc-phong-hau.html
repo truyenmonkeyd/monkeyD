@@ -99,6 +99,7 @@ body {
     padding: 14px;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: minmax(0, 1fr);
     gap: 10px;
     opacity: .65;
     filter: blur(1px);
@@ -117,6 +118,7 @@ body {
     position: absolute;
     inset: 0;
     background: rgba(255,255,255,.45);
+    pointer-events: none;
 }
 
 .gate-center {
@@ -209,7 +211,7 @@ body {
 }
 
 .watch {
-    background: #1877f2;
+    background: #e62117;
 }
 
 .note {
@@ -322,7 +324,9 @@ body {
 <header class="header">
     <div class="header-top">
         <div class="brand">NỮ CƯỜNG AUDIO</div>
-        <input class="search" id="search" placeholder="Tìm kiếm truyện audio...">
+        <input class="search" id="search"
+               placeholder="Tìm kiếm truyện audio..."
+               aria-label="Tìm kiếm truyện audio">
     </div>
 </header>
 
@@ -364,7 +368,7 @@ body {
                 </div>
 
                 <div class="done">
-                    TRUYỆN AUDIO
+                    TRUYỆN AUDIO ĐẦY ĐỦ
                 </div>
 
                 <a id="affiliateButton"
@@ -389,6 +393,7 @@ body {
 
             </div>
         </div>
+
     </div>
 
 </section>
@@ -414,7 +419,7 @@ body {
         <div class="story-name" id="unlockTitle"></div>
 
         <div class="done">
-            TRUYỆN AUDIO
+            TRUYỆN AUDIO ĐẦY ĐỦ
         </div>
 
         <a class="btn watch"
@@ -470,7 +475,7 @@ const PRIMARY_VIDEO = {
 
     image: "https://monkeydd.com/images/story/2026/12/20/1797752740-bao-nham-an-ta-doi-kieu-hoa.jpg",
 
-    url: "https://www.facebook.com/share/v/1EGJ7tvLVc/"
+    url: "https://youtu.be/Re7FA02n1T4"
 
 };
 
@@ -493,7 +498,7 @@ const AFFILIATE_LINKS = [
 ];
 
 // ==========================================
-// THU VIEN 6 VIDEO
+// THU VIEN MOI - 2 TRUYEN
 // ==========================================
 
 const VIDEOS = [
@@ -501,43 +506,11 @@ const VIDEOS = [
     PRIMARY_VIDEO,
 
     {
-        title: "Thái Tử Phi Nhờ Ta Giành Sủng, Trọng Sinh Ta Tặng Nàng Một Điệu Múa Chấn Động Đông Cung",
+        title: "AI CŨNG NÓI NƯƠNG TA KHÔNG XỨNG VỚI HẦU GIA, NHƯNG CHA CHƯA TỪNG NGHĨ VẬY",
 
-        image: "https://monkeydd.com/images/story/2026/12/09/1796749452-thai-tu-phi-muon-duoc-sung-ai-tro-lai-ta-day-nang-hien-vu.jpg",
+        image: "https://monkeydd.com/images/story/2027/01/02/1798848454-phu-than-cuoi-ke-thu-khong-doi-troi-chung-cua-mau-than.jpg",
 
-        url: "https://www.facebook.com/share/v/1AgxWr4D8R/"
-    },
-
-    {
-        title: "TRỌNG SINH, TA TRẢ HÔN ƯỚC CHO THIÊN KIM THẬT, NÀO NGỜ CHÀNG LẠI CẦU TA QUAY VỀ",
-
-        image: "https://monkeydd.com/images/story/2026/12/06/1796564037-tra-tuong-quan-cho-thien-kim.jpg",
-
-        url: "https://www.facebook.com/share/v/1FvYrUm7P4/"
-    },
-
-    {
-        title: "TỶ TỶ CƯỚP ÁO CƯỚI CỦA TA, TA LẠI ĐỂ MẮT ĐẾN HUYNH TRƯỞNG CỦA CHÚ RỂ",
-
-        image: "https://monkeydd.com/images/story/2026/12/01/1796135627-truong-ty-cuop-hon-the-tu-muon-cuoi-ta.jpg",
-
-        url: "https://www.facebook.com/reel/1484525933844474"
-    },
-
-    {
-        title: "Sáu Năm Sau Hòa Ly, Nàng Trở Về Kinh Thành Khiến Bùi Phủ Dậy Sóng",
-
-        image: "https://monkeydd.com/images/story/2026/08/23/1787419887-phu-nhan-thua-tuong.jpg",
-
-        url: "https://youtu.be/VdP5RxqzHf0"
-    },
-
-    {
-        title: "PHU QUÂN PHẢN BỘI, HUYNH TRƯỞNG HẠI TA, SỐNG LẠI TA ĐÒI TỪNG MÓN NỢ",
-
-        image: "https://monkeydd.com/images/story/2026/09/04/1788496057-dai-khoai-nhan-tam.jpg",
-
-        url: "https://www.youtube.com/watch?v=xVh88OOZwrk"
+        url: "https://youtu.be/auxEcyHwDdA"
     }
 
 ];
@@ -650,6 +623,8 @@ function finishPending() {
     pending = null;
 
     if (next === "libraryState") {
+
+        $("search").value = "";
 
         renderLibrary();
 
@@ -805,6 +780,8 @@ $("home").onclick = function(e) {
 
     e.preventDefault();
 
+    $("search").value = "";
+
     selectVideo(PRIMARY_VIDEO);
 
 };
@@ -814,6 +791,8 @@ $("browse").onclick = function(e) {
     e.preventDefault();
 
     pending = null;
+
+    $("search").value = "";
 
     renderLibrary();
 
@@ -858,9 +837,15 @@ try {
 
             prepareVideo(video);
 
-        }
+            showState(saved.state);
 
-        showState(saved.state);
+        } else {
+
+            prepareVideo(PRIMARY_VIDEO);
+
+            showState("gateState");
+
+        }
 
     }
 
